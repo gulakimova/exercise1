@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bg-img{
+    background-size: cover;
+    background-position: center center;
+    background-image: url(./images/bgimg.jpg);
+}
+.bg-img h1{
+    color: white;
+}
+.container{
+    width: 2800px;
+}
+.bg-img .header {
+    justify-content: space-between;
+    padding-top: 20px;
+}
+.netflix{
+    padding-left:  880px;
+    padding-right: 800px;
+}
+.n-series{
+    color: white;
+    padding-left: 106px;
+    padding-top: 70px;
+}
+.n-series span{
+    padding-left: 10px;
+    font-size: 38px;
+}
+.n-series h1{
+    padding-top: 20px;
+    font-size: 250px;
+    font-weight: 300;
+}
+.n-series img{
+    width: 70px;
+    height: 60px;
+}
+.SEASON{
+    color: white;
+    font-size: 38px;
+    padding-left: 106px;
+    padding-top: 20px;
+}
+.on{
+    padding-left: 370px;
+    padding-top: 80px;
+    font-size: 28px;
+}
+.films{
+    padding-top: 20px;
+    width: 800px;
+    margin-left: 106px;
+    padding-bottom: 220px;
+}
+.pouse{
+    color: white;
+    margin-left: 1000px;
+    display: flex;
+    margin-top:-600px;
+    padding-bottom:80px;
+    gap: 50px;
+}
+.img1{
+    width: 100px;
+    height: 100px;
+
+}
+.img2{
+    width: 60px;
+    height: 60px; 
+    margin-left: -115px;
+    margin-top: 20px;
+}
+.text{
+    color: black;
+    font-size: 24px;
+}
+.text p{
+    color: white;
+}
+.watch h3{
+    margin-left: 220px;
+    color: white;
+}
+.watch ul{
+    display: flex;
+   color: white;
+   gap: 60px;
+   margin-left: 116px;
+}
+.like{
+    margin-left: -250px;
+    margin-top: 250px;  
+}
+.like img{
+    margin-right: 10px;
+}
+.like1{
+    margin-left: -60px;
+}
+.like12{
+    margin-left: -45px;
+}
+.like2{
+    margin-left: -70px;
+}
+.like3{
+    margin-left: -70px;
+}
+.like4{
+    margin-left: -60px;
+    margin-right: 100px;
+}
+.like5{
+    margin-left: 40px;
+}
+.footer{
+    color: white;
+    background-color: black;
+}
+.footer1{
+    justify-items: center;
+    font-size: 120px;
+
+}
+.footer img{
+    width: 20px;
+    height: 20px;
+    margin-top: 45px;
+}
+.span1{
+    margin-left: 80px;
+}
+p{
+    color: white;
+}
+.cart{
+    display: flex;
+}
+.cards{
+    margin-left: 40px;
+    width: 450px;
+}
+.cards .imgout{
+    width: 420px;
+    height: 420px;
+}
+ .cards .line{
+    width: 420px;
+    height: 4px;
+    margin-top: -5px;
+    margin-bottom: 10px;
+}
+.cards .circle1 {
+margin-top: -500px;
+margin-left: 140px;
+width: 60px;
+height: 60px;
+}
+.cards .circle2 {
+margin-top: -500px;
+margin-left: -45px;
+width: 40px;
+height: 40px;
+}
+.cards span{
+    font-size: 28px;
+}
+.cards .n{
+    margin-top: -10px;
+    margin-left: 20px;
+    width: 40px;
+    height: 20px;
+}
+.season{
+    margin-left: -200px;
+}
+.cards .hd{
+    margin-top: -10px;
+    margin-left: 20px;
+}
+.cards .m{
+    margin-top: -10px;
+    margin-left: 20px;
+}
